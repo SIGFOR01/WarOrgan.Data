@@ -2,7 +2,7 @@ using WarOrgan.Data.BuildDataset.Utils;
 using WarOrgan.Data.BuildDataset.Validation;
 using WarOrgan.Model.DataSet;
 
-var defaultDatasetId = "Fracture";
+var defaultDatasetId = "HammerofDawn";
 var defaultVersion = new Version(1, 1, 0, 0);
 var defaultBuildDirectory = AppContext.BaseDirectory;
 
